@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE: 
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -10,42 +10,59 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
-
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+step-1
+- Open Autodesk Fusion 360 and create a new hybrid design.
+- Set the document units to millimetres (mm).
+step-2
+- Click Create Sketch and select the top view (X-Y plane).
+- Go to Create -> Rectangle -> 2-Point Rectangle and draw a rectangle of 49 mm height and 47 mm width.
+- Draw two squares of 6 mm side at the bottom-left and bottom-right corners.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+step-3
+- Click Finish Sketch and select Create -> Extrude.
+- Select the rectangular profile, leaving out the two small squares, and extrude it by 6 mm.
+- Set the operation to New Component and click OK.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+step-4
+- Click Create Sketch and select the front view (X-Z plane).
+- Draw a rectangle of 46 mm height and 6 mm width.
+- Finish Sketch, extrude it by 6 mm and set the operation to New Component.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+step-5
+- Select the leg component in the Browser tree and press Ctrl+C followed by Ctrl+V.
+- Create copies of the leg for all four corners of the base.
+- Use Assemble -> Joint to attach the legs to the base.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+step-6
+- Select the top face of each leg and the corresponding corner square.
+- Adjust the legs along the X, Y or Z direction so they fit the base exactly.
+- Set the motion type to Rigid and complete the joints.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+step-7
+- Click Create Sketch and select the front view.
+- Draw a rectangle of 46 mm height and 6 mm width.
+- From the top-right corner, draw a line of 56 mm at an angle of 70° with the horizontal.
+step-8
+- Draw a perpendicular horizontal line of 6 mm and close the shape to form a 56 × 6 mm rectangle.
+- Finish Sketch and extrude the profile by 6 mm, setting the operation to New Component.
+- Copy the component using Ctrl+C and Ctrl+V, then use Joint to attach the copies to the base.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+step-9
+- Choose Modify -> Fillet and select the outer top edges of the newly joined component.
+- Apply a fillet radius of 2 mm to the outer edges.
+- Apply a fillet radius of 3 mm to the inner edge.
+
+step-10
+- Click Create Sketch and draw a rectangle of 4 mm height and 35 mm width.
+- Finish Sketch, extrude it by 4 mm and set the operation to New Component.
+- Select the component in the Browser and press Ctrl+C and Ctrl+V to create a copy.
+
+step-11
+- Select the side face between the extending parts of the chair and click Create Sketch. Draw a 20 mm line upwards along the extension, followed by a perpendicular line at a distance of 1 mm. Draw a square of 4 mm at its endpoint.
+
+- Finish Sketch and use Assemble -> Joint to attach the 35 × 4 mm component to the square. On the same side face, draw a 16 mm line from the nearest horizontal line, followed by a perpendicular 1 mm line and a 4 mm square. Use Assemble → Joint to attach the remaining piece.
+- Save the completed 3D model. Generate an engineering drawing using Design → Drawing → From Design. Choose A4 landscape, place the base, projected front, top and side views, and an isometric view. Add dimensions and annotations, then save the drawing.
 
 ## OUTPUT:
 
